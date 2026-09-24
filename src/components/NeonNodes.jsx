@@ -6,6 +6,11 @@ export default function NeonNodes({ children }) {
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
+
+    if (window.matchMedia("(pointer: coarse), (prefers-reduced-motion: reduce)").matches) {
+      return;
+    }
+
     const ctx = canvas.getContext('2d');
     let animationFrameId;
 
@@ -15,7 +20,7 @@ export default function NeonNodes({ children }) {
     canvas.height = height;
 
     const nodes = [];
-    const numNodes = Math.floor((width * height) / 15000); // Responsive amount of nodes
+    const numNodes = Math.min(70, Math.floor((width * height) / 22000));
     const maxDistance = 150;
 
     for (let i = 0; i < numNodes; i++) {

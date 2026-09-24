@@ -1,7 +1,5 @@
 import { motion, useInView } from 'framer-motion';
 import { useEffect, useRef, useState } from 'react';
-import { ShootingStars } from './ShootingStars';
-import { StarsBackground } from './StarsBackground';
 
 // Helper: wraps specific words in orange highlight spans
 function highlightText(text, highlights = []) {
@@ -54,12 +52,6 @@ export default function Prizes() {
 
   return (
     <section id="prizes" className="relative py-16 md:py-24 lg:py-32 overflow-hidden">
-      {/* Background stars */}
-      <div className="absolute inset-0 z-0 pointer-events-none">
-        <StarsBackground />
-        <ShootingStars />
-      </div>
-
       <div className="relative z-10 container mx-auto px-5 sm:px-6 md:px-8">
         <motion.h2
           initial={{ opacity: 0, y: -40 }}

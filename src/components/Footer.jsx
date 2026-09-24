@@ -346,7 +346,7 @@ export default function Footer() {
       {/* Background Watermark */}
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
         <h1 className="text-[40px] md:text-[100px] lg:text-[140px] font-extrabold text-gray-300/5 tracking-widest select-none uppercase">
-          Tech<span className="text-blue-400">X</span>cellence - 2026
+          TechXcellence - 2026
         </h1>
       </div>
 

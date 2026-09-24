@@ -1,7 +1,5 @@
 import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 
-import ParticleBackground from "./components/ParticleBackground";
-import CursorTrail from "./components/CursorTrail";
 
 import Footer from "./components/Footer";
 import Hero from "./components/Hero";
@@ -48,7 +46,7 @@ const Home = () => {
             href="https://forms.gle/THwxd7ivpvP9FeEH6"
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-blue-500 text-white px-6 py-2 rounded-lg font-semibold"
+            className="bg-orange-500 text-black px-6 py-2 rounded-lg font-semibold"
             initial={{ opacity: 0, scale: 0.5 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.3 }}
@@ -91,9 +89,6 @@ export default function App() {
     <BrowserRouter>
       <ToastProvider >
         <div className="relative min-h-screen bg-black overflow-hidden">
-
-          <ParticleBackground />
-          <CursorTrail />
 
           <ScrollToTop />
           {/* <Header /> */}

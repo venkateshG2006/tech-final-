@@ -1,7 +1,5 @@
 import { motion, useInView } from "framer-motion";
-import { useEffect, useRef, useState } from "react";
-import { ShootingStars } from "./ShootingStars";
-import { StarsBackground } from "./StarsBackground";
+import { useEffect, useRef } from "react";
 
 const steps = [
   {
@@ -40,13 +38,6 @@ const steps = [
 
 /* ─── Urgency Deadline Badge ─── */
 function DeadlineBadge() {
-  const [pulse, setPulse] = useState(0);
-
-  useEffect(() => {
-    const id = setInterval(() => setPulse((p) => p + 1), 50);
-    return () => clearInterval(id);
-  }, []);
-
   // Compute days left
   const deadline = new Date("2025-04-15T23:59:59");
   const now = new Date();
@@ -250,12 +241,6 @@ export default function RegistrationProcess() {
       ref={sectionRef}
       className="relative py-24 overflow-hidden bg-neutral-950"
     >
-      {/* Stars + shooting stars bg */}
-      <div className="absolute inset-0 z-0 pointer-events-none">
-        <StarsBackground />
-        <ShootingStars />
-      </div>
-
       <div className="container mx-auto px-6 relative z-10">
         {/* Heading */}
         <motion.div
