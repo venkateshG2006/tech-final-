@@ -1,0 +1,249 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --font-sans: "Space Grotesk", sans-serif;
+
+  --color-neon-blue: #00BFFF;
+  --color-dark-navy: #0A0F1F;
+  --color-deep-black: #000814;
+  --color-soft-blue-gray: #A0B3C2;
+
+  --color-orange-300: #93c5fd;
+  --color-orange-400: #60a5fa;
+  --color-orange-500: #2563eb;
+  --color-orange-600: #1d4ed8;
+  --color-orange-900: #172554;
+  --color-yellow-400: #60a5fa;
+  --color-yellow-950: #172554;
+
+
+  --shadow-neon: 0 0 10px #00BFFF, 0 0 20px #00BFFF;
+  --shadow-neon-lg: 0 0 15px #00BFFF, 0 0 30px #00BFFF;
+
+  --animate-pulse: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-glitch: glitch 1s linear infinite;
+  --animate-float: float 15s linear infinite;
+  --animate-timeline-glow: timeline-glow 2s infinite;
+
+  @keyframes pulse {
+
+    0%,
+    100% {
+      transform: scale(1);
+    }
+
+    50% {
+      transform: scale(1.05);
+    }
+  }
+
+  @keyframes glitch {
+
+    2%,
+    64% {
+      transform: translate(2px, 0) skew(5deg);
+    }
+
+    4%,
+    60% {
+      transform: translate(-2px, 0) skew(-5deg);
+    }
+
+    62% {
+      transform: translate(0, 0) skew(5deg);
+    }
+  }
+
+  @keyframes float {
+    0% {
+      transform: translateY(0);
+    }
+
+    100% {
+      transform: translateY(-100vh);
+    }
+  }
+
+  @keyframes timeline-glow {
+
+    0%,
+    100% {
+      opacity: 0.5;
+    }
+
+    50% {
+      opacity: 1;
+    }
+  }
+}
+
+body {
+  @apply bg-gradient-to-b from-deep-black to-dark-navy text-white font-sans min-h-screen overflow-x-hidden;
+}
+
+.header-brand {
+  color: #ffffff;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-shadow: 0 0 8px rgba(147, 197, 253, 0.55), 0 0 18px rgba(37, 99, 235, 0.35);
+  animation: brand-light 2.8s ease-in-out infinite;
+}
+
+.header-brand-x {
+  color: #60a5fa;
+  text-shadow: 0 0 8px rgba(96, 165, 250, 0.95), 0 0 18px rgba(37, 99, 235, 0.75);
+}
+
+.hero-brand-x {
+  color: #60a5fa;
+  text-shadow: 0 0 12px rgba(147, 197, 253, 0.95), 0 0 28px rgba(37, 99, 235, 0.85);
+}
+
+@keyframes brand-light {
+  0%,
+  100% {
+    text-shadow: 0 0 8px rgba(147, 197, 253, 0.5), 0 0 18px rgba(37, 99, 235, 0.3);
+  }
+
+  50% {
+    text-shadow: 0 0 11px rgba(191, 219, 254, 0.8), 0 0 24px rgba(37, 99, 235, 0.55);
+  }
+}
+
+* {
+  color-scheme: dark;
+}
+
+.glass {
+  @apply bg-black/30 backdrop-blur-xl border border-neon-blue/30 rounded-xl shadow-lg;
+}
+
+.glow {
+  @apply shadow-neon transition-all duration-300;
+}
+
+.glow:hover {
+  @apply shadow-neon-lg scale-105;
+}
+
+.ripple {
+  position: relative;
+  overflow: hidden;
+}
+
+.ripple:active::after {
+  @apply content-[''] absolute inset-[-50%] pointer-events-none;
+  background: radial-gradient(circle, rgba(0, 191, 255, 0.4) 10%, transparent 10.01%);
+  animation: ripple 0.6s linear;
+}
+
+@keyframes ripple {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+.input-glow:focus {
+  @apply border-neon-blue shadow-neon outline-none;
+}
+
+
+
+/* Custom Entry Animations */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes zoom-in-95 {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-in {
+  animation-duration: 500ms;
+  animation-fill-mode: both;
+}
+
+.fade-in {
+  animation-name: fade-in;
+}
+
+.slide-up {
+  animation-name: slide-up;
+}
+
+.zoom-in-95 {
+  animation-name: zoom-in-95;
+}
+
+.duration-700 {
+  animation-duration: 700ms;
+}
+
+.notice-box {
+  padding: 10px 16px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #60a5fa;
+
+  background: rgba(0, 0, 0, 0.7);
+  border: 1px solid rgba(96, 165, 250, 0.4);
+  border-radius: 8px;
+  backdrop-filter: blur(8px);
+
+  /* 🔥 Neon Glow */
+  box-shadow:
+    0 0 5px #60a5fa,
+    0 0 15px rgba(96, 165, 250, 0.8),
+    0 0 30px rgba(96, 165, 250, 0.6);
+
+  text-shadow:
+    0 0 5px #60a5fa,
+    0 0 10px #60a5fa;
+
+  /* ✨ Smooth breathing glow */
+  animation: glowPulse 2s infinite ease-in-out;
+}
+
+@keyframes glowPulse {
+  0%, 100% {
+    box-shadow:
+      0 0 5px #60a5fa,
+      0 0 15px rgba(96, 165, 250, 0.8),
+      0 0 30px rgba(96, 165, 250, 0.6);
+  }
+  50% {
+    box-shadow:
+      0 0 10px #60a5fa,
+      0 0 25px rgba(96, 165, 250, 1),
+      0 0 50px rgba(96, 165, 250, 0.9);
+  }
+}
