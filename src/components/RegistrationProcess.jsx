@@ -279,7 +279,7 @@ export default function RegistrationProcess() {
           className="flex justify-center mt-14"
         >
           <motion.a
-            href="https://forms.gle/zHTv3Cats32VdVLN7"
+            href="https://forms.gle/xn3oDurBSVtuEyz6A"
             target="_blank"
             rel="noopener noreferrer"
             className="group relative px-8 py-3.5 rounded-xl font-bold text-black bg-orange-500 overflow-hidden"

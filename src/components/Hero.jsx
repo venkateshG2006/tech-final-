@@ -256,7 +256,7 @@ export default function Hero({ children }) {
     <>
       <section
         id="home"
-        className="relative h-screen w-full overflow-hidden bg-black text-white font-sans selection:bg-blue-500/30 pt-4"
+        className="relative min-h-screen w-full overflow-hidden bg-black text-white font-sans selection:bg-blue-500/30 pt-4"
       >
         <NeonNodes>
           {/* Background Layers */}
@@ -266,14 +266,14 @@ export default function Hero({ children }) {
           <div className="absolute inset-0 z-[2] bg-gradient-to-b from-black/40 via-transparent to-black pointer-events-none" />
 
           {/* Main Content Container - Forced to 100vh with flex-col */}
-          <div className="relative z-10 flex flex-col items-center justify-between h-screen w-full px-4 py-6 md:py-10 text-center">
+          <div className="relative z-10 flex min-h-screen flex-col items-center justify-between w-full px-4 py-6 md:py-10 text-center">
 
             {/* 1. Header Area (Logos & College) */}
             <div className="flex flex-col items-center gap-4 w-full">
               <motion.div
                 initial={{ opacity: 0, y: -20 }}
                 animate={{ opacity: 1, y: 0 }}
-                className="flex items-center justify-center gap-4 md:gap-8"
+                className="flex w-full flex-wrap items-center justify-center gap-3 md:gap-8"
               >
                 {logos.map((logo, index) => (
                   <img
@@ -318,7 +318,7 @@ export default function Hero({ children }) {
                 initial={{ opacity: 0, scale: 0.95 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.8 }}
-                className="text-7xl sm:text-8xl md:text-9xl lg:text-[11rem] font-black tracking-tighter leading-none"
+                className="max-w-full text-5xl sm:text-8xl md:text-9xl lg:text-[11rem] font-black tracking-tighter leading-none"
               >
                 <span className="bg-clip-text text-transparent bg-gradient-to-b from-white to-white mb-7">
                   Tech<span className="hero-brand-x">X</span>cellence

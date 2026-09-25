@@ -335,7 +335,7 @@ export default function Footer() {
             repeat: Infinity,
             ease: "easeInOut",
           }}
-          className="w-[600px] h-[500px] md:w-[800px] md:h-[700px] rounded-full blur-[80px] md:blur-[120px]"
+          className="h-[70vw] w-[85vw] max-w-[800px] rounded-full blur-[80px] md:h-[700px] md:w-[800px] md:blur-[120px]"
           style={{
             background:
               "radial-gradient(circle, rgba(255,115,0,8) 0%, rgba(255,115,0,0.45) 35%, rgba(255,115,0,0.18) 60%, transparent 75%)",

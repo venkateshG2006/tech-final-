@@ -113,6 +113,14 @@ body {
 
 * {
   color-scheme: dark;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
 }
 
 .glass {
@@ -147,6 +155,14 @@ body {
 
 .input-glow:focus {
   @apply border-neon-blue shadow-neon outline-none;
+}
+
+@media (max-width: 768px) {
+  .notice-box {
+    max-width: calc(100vw - 2rem);
+    padding: 8px 12px;
+    font-size: 10px;
+  }
 }
 
 

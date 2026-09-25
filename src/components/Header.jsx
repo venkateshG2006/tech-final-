@@ -89,7 +89,7 @@
 
 //           {scrolled && (
 //             <motion.a
-//               href="https://forms.gle/DamccNwnjHAnsFuq5"
+//               href="https://forms.gle/xn3oDurBSVtuEyz6A"
 //               target="_blank"
 //               rel="noopener noreferrer"
 //               className="bg-neon-blue text-white px-4 py-2 rounded"
@@ -199,7 +199,7 @@ export default function Header() {
           {/* On home page: show Register only after scrolling. On other pages: always show it. */}
           {(location.pathname !== "/" || scrolled) && (
           <motion.a
-            href="https://forms.gle/zHTv3Cats32VdVLN7"
+            href="https://forms.gle/xn3oDurBSVtuEyz6A"
             target="_blank"
             rel="noopener noreferrer"
             className="bg-orange-500 text-black px-6 py-2 rounded-lg font-semibold"
@@ -210,7 +210,7 @@ export default function Header() {
             Register
           </motion.a>
           // <MotionLink //after 1th april, change this to registrationcommingsoon to motion.a tag and add href to google form
-          //   // href="https://forms.gle/WHKsA2tNqgnev9an7"
+          //   // href="https://forms.gle/xn3oDurBSVtuEyz6A"
           //   // target="_blank"
           //   // rel="noopener noreferrer"
           //   to="/notifyme"
