@@ -309,6 +309,15 @@ export default function Hero({ children }) {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.2 }}
+                className="mb-2 text-[10px] sm:text-xs md:text-sm font-bold tracking-[0.35em] uppercase text-orange-400"
+              >
+                Organised by Algo Arena
+              </motion.p>
+
+              <motion.p
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ delay: 0.2 }}
                 className="text-[10px] sm:text-xs font-bold tracking-[0.5em] uppercase text-blue-400"
               >
                 Presents

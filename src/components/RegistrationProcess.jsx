@@ -31,7 +31,7 @@ const steps = [
     icon: "💳",
     title: "Payment & Confirm",
     description:
-      "Pay ₹250 per head to secure your spot. Upload the payment screenshot as acknowledgement — and you're all set!",
+      "Pay ₹600 per team to secure your spot. Upload the payment screenshot as acknowledgement — and you're all set!",
     tag: "Step 4",
   },
 ];
