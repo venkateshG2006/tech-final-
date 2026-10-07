@@ -39,7 +39,7 @@ const steps = [
 /* ─── Urgency Deadline Badge ─── */
 function DeadlineBadge() {
   // Compute days left
-  const deadline = new Date("2025-04-15T23:59:59");
+  const deadline = new Date("2026-10-26T23:59:59");
   const now = new Date();
   const msLeft = deadline - now;
   const daysLeft = Math.max(0, Math.ceil(msLeft / (1000 * 60 * 60 * 24)));
@@ -109,7 +109,7 @@ function DeadlineBadge() {
               }}
               transition={{ duration: 1.2, repeat: Infinity }}
             >
-              October 20<sup className="lowercase">th</sup> 2026
+              October 26<sup className="lowercase">th</sup> 2026
             </motion.span>
           </p>
 

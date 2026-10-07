@@ -473,10 +473,9 @@ export default function About() {
 
                                 <ul className="space-y-3 text-center">
                                     {[
-                                        "Srujana Deshpande (ISE)",
-                                        "Hitesh R (ISE)",
-                                        "Poorvika Gowda (ECE)",
-                                        "Aaiman Fhalak (CSE)",
+                                        "Harsha Reddy (CSE)",
+                                        "Venkatesh G (CSE)",
+                                        "Ullas NR (CSE)",
                                     ].map((name) => (
                                         <li
                                             key={name}
@@ -496,12 +495,10 @@ export default function About() {
 
                                 <ul className="space-y-3 text-center">
                                     {[
-                                        "Dr. Pratibhadevi Tapasetti (ECE)",
-                                        "Dr. Vinodkumar Biradar (MECH)",
-                                        "Prof. Sangeetha N (AIML)",
-                                        "Prof. Kavya B K (CSE)",
-                                        "Prof. Kavya A D (ISE)",
-                                        "Prof. Rakshitha G (CIVIL)",
+                                        "Prof.Kavya BK (CSE)",
+                                        "Mr.Binoy Das (CSE)",
+                                        "Mr.Nayan Das (CSE)",
+                                        "Mr.Sumantra Dutta(CSE)",
                                     ].map((name) => (
                                         <li
                                             key={name}

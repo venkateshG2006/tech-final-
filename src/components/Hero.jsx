@@ -363,7 +363,7 @@ export default function Hero({ children }) {
                 className="px-4 py-1 border-y border-white/10"
               >
                 <p className="text-[11px] sm:text-sm md:text-lg font-bold tracking-[0.1em] text-blue-400 uppercase">
-                  28<sup className="lowercase">th</sup> & 29<sup className="lowercase">th</sup>, October 2026
+                  5<sup className="lowercase">th</sup> & 6<sup className="lowercase">th</sup>, November 2026
                 </p>
               </motion.div>
             </div>
@@ -394,7 +394,7 @@ export default function Hero({ children }) {
           <div className="fixed bottom-5 right-5 z-50">
             <div className="notice-box">
               ⚠️ Hurry up !<br/>
-              Registration closes on 20<sup className="lowercase">th</sup> October 2026
+              Registration closes on 26<sup className="lowercase">th</sup> October 2026
             </div>
           </div>
         </NeonNodes>
