@@ -495,10 +495,12 @@ export default function About() {
 
                                 <ul className="space-y-3 text-center">
                                     {[
-                                        "Prof.Kavya BK (CSE)",
-                                        "Mr.Binoy Das (CSE)",
-                                        "Mr.Nayan Das (CSE)",
-                                        "Mr.Sumantra Dutta(CSE)",
+                                        "Prof. Kavya B K (CSE)",
+                                        "Prof. Manjunath T N (CSE)",
+                                        "Prof. Saravana M K (CSE)",
+                                        "Prof. Binoy Das (CSE)",
+                                        "Prof. Nayan Das (CSE)",
+                                        "Prof. Sumantra Dutta (CSE)",
                                     ].map((name) => (
                                         <li
                                             key={name}
