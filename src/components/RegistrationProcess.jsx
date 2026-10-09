@@ -1,37 +1,37 @@
 import { motion, useInView } from "framer-motion";
-import { useEffect, useRef } from "react";
+import { useRef } from "react";
 
 const steps = [
   {
     number: "01",
-    icon: "🎨",
-    title: "Choose a Theme",
+    icon: "📝",
+    title: "Register Your Team",
     description:
-      "Pick 1 out of 5 cutting-edge themes that resonate with your team's vision. Each theme opens a unique problem space for you to explore and innovate.",
+      "Submit your team details to register. No idea, abstract, or PPT is required before the hackathon.",
     tag: "Step 1",
   },
   {
     number: "02",
-    icon: "🔍",
-    title: "Select Problem Statement",
+    icon: "💳",
+    title: "Confirm Your Spot",
     description:
-      "Browse curated problem statements aligned with your chosen theme. Pick the one that challenges your team the most and aligns with your strengths.",
+      "Pay ₹600 per team and upload the payment screenshot as acknowledgement to secure your place.",
     tag: "Step 2",
   },
   {
     number: "03",
-    icon: "📄",
-    title: "Abstract Submission",
+    icon: "💡",
+    title: "Get the Challenge",
     description:
-      "Hit Register, fill in your team details, and submit a concise abstract describing your approach to the chosen problem statement.",
+      "The problem statement will be revealed on hackathon day. You do not need to select one in advance.",
     tag: "Step 3",
   },
   {
     number: "04",
-    icon: "💳",
-    title: "Payment & Confirm",
+    icon: "🚀",
+    title: "Build & Present",
     description:
-      "Pay ₹600 per team to secure your spot. Upload the payment screenshot as acknowledgement — and you're all set!",
+      "Collaborate during the hackathon to build your solution, then present it to the judges.",
     tag: "Step 4",
   },
 ];
@@ -254,7 +254,7 @@ export default function RegistrationProcess() {
             <span className="text-orange-500">Process</span>
           </h2>
           <p className="text-white/50 text-lg max-w-xl mx-auto">
-            Four simple steps to secure your place in Nexora 2026.
+            Register your team, then take on the challenge when it is revealed on hackathon day.
           </p>
         </motion.div>
 

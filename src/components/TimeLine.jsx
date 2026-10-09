@@ -5,27 +5,27 @@ import { ShootingStars } from "./ShootingStars";
 const roadmap = [
   {
     phase: "01",
-    label: "Start here",
+    label: "Before the event",
     title: "Registration",
-    text: "Register your team, shape your idea, and submit your abstract for the hackathon.",
+    text: "Register your team and confirm your participation. You do not need to submit an idea, abstract, or PPT in advance.",
   },
   {
     phase: "02",
-    label: "Build together",
+    label: "Challenge reveal",
     title: "Hackathon Day",
-    text: "Collaborate, prototype, and turn your concept into a working solution during the 24-hour challenge.",
+    text: "The hackathon problem statement will be announced on the day. Choose your approach and get ready to build.",
   },
   {
     phase: "03",
-    label: "Sharpen the idea",
-    title: "Monitoring",
-    text: "Industry mentors review your progress and help you refine the product, pitch, and impact.",
+    label: "Create your solution",
+    title: "Build & Mentorship",
+    text: "Work with your team to develop a solution during the challenge, with mentors available to guide your progress.",
   },
   {
     phase: "04",
     label: "Take the stage",
     title: "Final Pitch",
-    text: "Present your project to judges and the audience with clarity, confidence, and evidence.",
+    text: "Present the solution you built during the hackathon to the judges and explain its impact.",
   },
   {
     phase: "05",
@@ -47,11 +47,11 @@ export default function TimeLine() {
         <div className="mb-16 max-w-2xl">
           <p className="mb-4 text-sm font-semibold uppercase tracking-[0.35em] text-blue-400">The roadmap</p>
           <h2 className="text-5xl font-bold tracking-tight text-white md:text-7xl">
-            From idea
+            From challenge
             <span className="block text-blue-400">to impact.</span>
           </h2>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/65">
-            Follow the five moments that take every team from their first registration to the final result.
+            Register your team, discover the challenge on hackathon day, and take your solution from build to final results.
           </p>
         </div>
 

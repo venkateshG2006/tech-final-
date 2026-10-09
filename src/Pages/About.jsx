@@ -495,8 +495,6 @@ export default function About() {
 
                                 <ul className="space-y-3 text-center">
                                     {[
-                                        "Prof. Kavya B K (CSE)",
-                                        "Prof. Manjunath T N (CSE)",
                                         "Prof. Saravana M K (CSE)",
                                         "Prof. Binoy Das (CSE)",
                                         "Prof. Nayan Das (CSE)",

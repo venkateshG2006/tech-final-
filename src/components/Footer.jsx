@@ -382,12 +382,6 @@ export default function Footer() {
             <p>
               Prof. Manjunath TN | Prof. Kavya B K
             </p>
-            <p>
-              Prof. Manjunath T N
-            </p>
-            <p>
-              Prof. Saravana M K
-            </p>
             <p className="flex flex-col sm:flex-row justify-center items-center gap-2 sm:gap-4 mt-4">
               <a href="tel:+919742450410" className="hover:text-orange-500 transition-colors">
                 +91 9742450410
