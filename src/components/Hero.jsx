@@ -239,7 +239,6 @@
 // }
 
 
-
 import { motion } from "framer-motion";
 import { BackgroundPaths } from "./21stdevcomponent";
 import CounterDaisy from "./CounterDaisy";
@@ -398,13 +397,6 @@ export default function Hero({ children }) {
               </motion.div>
             </div>
 
-          </div>
-          {/* 🔔 Floating Notice */}
-          <div className="fixed bottom-5 right-5 z-50">
-            <div className="notice-box">
-              ⚠️ Hurry up !<br/>
-              Registration closes on 26<sup className="lowercase">th</sup> October 2026
-            </div>
           </div>
         </NeonNodes>
       </section>
