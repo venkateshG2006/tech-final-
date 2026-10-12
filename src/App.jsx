@@ -115,7 +115,7 @@ const Home = () => {
               <span aria-hidden="true" className="text-xl leading-none">×</span>
             </button>
             <p className="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-orange-400">
-              Nexora 2026
+              Techxcellence 2026
             </p>
             <h2 id="registration-fee-title" className="text-2xl font-bold">
               Registration is Open!
