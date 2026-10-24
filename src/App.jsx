@@ -128,7 +128,7 @@ const Home = () => {
               Complete your team registration before the deadline.
             </p>
             <p className="mb-6 rounded-xl border border-orange-500/30 bg-orange-500/10 px-4 py-3 font-bold text-orange-300">
-              Last date to register: October 26th, 2026
+              Last date to register: October 31st, 2026
             </p>
             <a
               href="https://forms.gle/xn3oDurBSVtuEyz6A"
