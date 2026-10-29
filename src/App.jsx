@@ -117,27 +117,22 @@ const Home = () => {
             <p className="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-orange-400">
               Techxcellence 2026
             </p>
-            <h2 id="registration-fee-title" className="text-2xl font-bold">
-              Registration is Open!
+            <h2 id="registration-fee-title" className="text-2xl font-bold text-white">
+              Registration Closed
             </h2>
-            <p className="my-5 text-5xl font-extrabold text-orange-400">
-              ₹600
-              <span className="ml-2 text-base font-medium text-gray-300">per team</span>
-            </p>
-            <p id="registration-fee-description" className="mb-6 text-sm leading-relaxed text-gray-300">
-              Complete your team registration before the deadline.
-            </p>
-            <p className="mb-6 rounded-xl border border-orange-500/30 bg-orange-500/10 px-4 py-3 font-bold text-orange-300">
-              Last date to register: October 31st, 2026
-            </p>
-            <a
-              href="https://forms.gle/xn3oDurBSVtuEyz6A"
-              target="_blank"
-              rel="noopener noreferrer"
+            <div className="my-6 rounded-2xl border border-red-500/30 bg-red-500/10 px-5 py-4 text-center">
+              <p className="text-4xl font-black text-red-400">Closed</p>
+              <p id="registration-fee-description" className="mt-2 text-sm leading-relaxed text-gray-300">
+                Registration for this edition has ended. Stay tuned for the next event.
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={() => setRegistrationPopupOpen(false)}
               className="inline-flex items-center justify-center rounded-lg bg-orange-500 px-6 py-3 font-semibold text-black transition hover:bg-orange-400"
             >
-              Register Now
-            </a>
+              Close
+            </button>
             <button
               type="button"
               onClick={() => setRegistrationPopupOpen(false)}
